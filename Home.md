@@ -1,1 +1,1 @@
-Welcome to the backend-learning wiki!
+这里是酷诺后端小组的 Wiki。提供一些后端学习路线和学习资源。目前正在完善中。
